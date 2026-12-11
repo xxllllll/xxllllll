@@ -1,0 +1,51 @@
+name: Update GitHub Profile
+
+on:
+  schedule:
+    # 每天 UTC 18:00（北京时间次日 02:00）自动刷新
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "config.json"
+      - "scripts/generate_profile.py"
+      - ".github/workflows/update-profile.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate Profile SVGs (Banner, Snake, 3D Skyline, Languages & Projects)
+        env:
+          # 配置只读 PAT（Secrets: PROFILE_TOKEN）后每天自动聚合含私有仓库在内的真实语言占比与提交日历
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: python3 scripts/generate_profile.py
+
+      - name: Commit & Push updated assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ data/stats.json README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(profile): refresh generated SVGs and stats"
+          git push

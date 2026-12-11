@@ -1,0 +1,58 @@
+{
+  "username": "xxllllll",
+  "display_name": "xxllllll",
+  "status_line": "ONLINE · RUST / GO / TYPESCRIPT / PYTHON",
+  "greeting": "Hi, I’m xxllllll",
+  "typing_lines": [
+    "building self-hosted media & cloud tools.",
+    "crafting single-binary systems in Rust & Go.",
+    "shipping cross-platform apps & Agent skills.",
+    "automating homelabs & DevOps workflows."
+  ],
+  "since_year": 2018,
+  "max_languages": 5,
+  "exclude_languages": [
+    "HTML",
+    "CSS",
+    "SCSS",
+    "Shell",
+    "Dockerfile",
+    "Makefile",
+    "Batchfile",
+    "PowerShell"
+  ],
+  "projects": [
+    {
+      "name": "CloudSpine",
+      "stack": "Rust · Postgres",
+      "color": "#dea584",
+      "description": "自托管云盘索引、无状态 307 网关与编排控制套件",
+      "visibility": "private",
+      "url": ""
+    },
+    {
+      "name": "Coby",
+      "stack": "Go · SQLite",
+      "color": "#00ADD8",
+      "description": "兼容 Emby 4.10 全量 583 API 的现代个人影院服务器",
+      "visibility": "private",
+      "url": ""
+    },
+    {
+      "name": "LumiReel",
+      "stack": "Dart · Flutter",
+      "color": "#00B4AB",
+      "description": "全本地取流与播放的跨平台原生端侧播放器",
+      "visibility": "private",
+      "url": ""
+    },
+    {
+      "name": "tmdb-proxy",
+      "stack": "Go · HTTP/2",
+      "color": "#00ADD8",
+      "description": "单域名 TMDB / TheTVDB 多级缓存反向代理（~7MB 镜像）",
+      "visibility": "public",
+      "url": "https://github.com/xxllllll/tmdb-proxy"
+    }
+  ]
+}
