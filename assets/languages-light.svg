@@ -4,14 +4,14 @@
   <text x="388" y="32" text-anchor="end" fill="#59636e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">14 Original Repos</text>
   <circle cx="25" cy="60" r="4.5" fill="#3572A5"/>
   <text x="36" y="64" fill="#1f2328" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">Python</text>
-  <text x="388" y="64" text-anchor="end" fill="#59636e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">28.2%</text>
+  <text x="388" y="64" text-anchor="end" fill="#59636e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">27.7%</text>
   <rect x="20" y="72" width="368" height="8" rx="4" fill="#eaeef2"/>
-  <rect x="20" y="72" width="103.8" height="8" rx="4" fill="#3572A5"/>
+  <rect x="20" y="72" width="101.9" height="8" rx="4" fill="#3572A5"/>
   <circle cx="25" cy="102" r="4.5" fill="#3178c6"/>
   <text x="36" y="106" fill="#1f2328" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">TypeScript</text>
-  <text x="388" y="106" text-anchor="end" fill="#59636e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">25.0%</text>
+  <text x="388" y="106" text-anchor="end" fill="#59636e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">24.9%</text>
   <rect x="20" y="114" width="368" height="8" rx="4" fill="#eaeef2"/>
-  <rect x="20" y="114" width="92.0" height="8" rx="4" fill="#3178c6"/>
+  <rect x="20" y="114" width="91.6" height="8" rx="4" fill="#3178c6"/>
   <circle cx="25" cy="144" r="4.5" fill="#00ADD8"/>
   <text x="36" y="148" fill="#1f2328" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">Go</text>
   <text x="388" y="148" text-anchor="end" fill="#59636e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">23.1%</text>
@@ -19,9 +19,9 @@
   <rect x="20" y="156" width="85.0" height="8" rx="4" fill="#00ADD8"/>
   <circle cx="25" cy="186" r="4.5" fill="#dea584"/>
   <text x="36" y="190" fill="#1f2328" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">Rust</text>
-  <text x="388" y="190" text-anchor="end" fill="#59636e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">17.1%</text>
+  <text x="388" y="190" text-anchor="end" fill="#59636e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">17.9%</text>
   <rect x="20" y="198" width="368" height="8" rx="4" fill="#eaeef2"/>
-  <rect x="20" y="198" width="62.9" height="8" rx="4" fill="#dea584"/>
+  <rect x="20" y="198" width="65.9" height="8" rx="4" fill="#dea584"/>
   <circle cx="25" cy="228" r="4.5" fill="#00B4AB"/>
   <text x="36" y="232" fill="#1f2328" font-size="13" font-weight="500" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">Dart</text>
   <text x="388" y="232" text-anchor="end" fill="#59636e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">4.9%</text>
@@ -32,7 +32,7 @@
   <text x="78.0" y="320" text-anchor="middle" fill="#1f2328" font-size="15" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">21</text>
   <text x="78.0" y="338" text-anchor="middle" fill="#59636e" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Total Repos</text>
   <rect x="146.0" y="298" width="116.0" height="52" rx="8" fill="#f1f5f9" stroke="#e5e9ef" stroke-width="0.8"/>
-  <text x="204.0" y="320" text-anchor="middle" fill="#1f2328" font-size="15" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">4,269</text>
+  <text x="204.0" y="320" text-anchor="middle" fill="#1f2328" font-size="15" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">4,315</text>
   <text x="204.0" y="338" text-anchor="middle" fill="#59636e" font-size="12" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Year Commits</text>
   <rect x="272.0" y="298" width="116.0" height="52" rx="8" fill="#f1f5f9" stroke="#e5e9ef" stroke-width="0.8"/>
   <text x="330.0" y="320" text-anchor="middle" fill="#1f2328" font-size="15" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">2018</text>
