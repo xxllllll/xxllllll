@@ -4,40 +4,33 @@
   "original_repos": 14,
   "languages": [
     {
-      "name": "Python",
-      "color": "#3572A5",
-      "percent": 27.8
-    },
-    {
-      "name": "TypeScript",
-      "color": "#3178c6",
-      "percent": 24.8
-    },
-    {
       "name": "Go",
       "color": "#00ADD8",
-      "percent": 23.1
+      "percent": 30.2
     },
     {
       "name": "Rust",
       "color": "#dea584",
-      "percent": 17.8
+      "percent": 29.4
+    },
+    {
+      "name": "TypeScript",
+      "color": "#3178c6",
+      "percent": 23.2
+    },
+    {
+      "name": "Python",
+      "color": "#3572A5",
+      "percent": 8.8
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "percent": 4.9
+      "percent": 6.3
     }
   ],
-  "yearly_contributions": 4344,
+  "yearly_contributions": 4416,
   "daily_counts": {
-    "2025-12-21": 1,
-    "2025-12-22": 1,
-    "2025-12-23": 1,
-    "2025-12-24": 1,
-    "2025-12-25": 2,
-    "2025-12-26": 1,
-    "2025-12-27": 1,
     "2025-12-28": 1,
     "2025-12-29": 1,
     "2025-12-30": 1,
@@ -391,7 +384,8 @@
     "2026-12-15": 21,
     "2026-12-16": 36,
     "2026-12-17": 49,
-    "2026-12-18": 26
+    "2026-12-18": 87,
+    "2026-12-19": 19
   },
-  "updated_at": "2026-12-18"
+  "updated_at": "2026-12-19"
 }
