@@ -6,30 +6,30 @@
     {
       "name": "Rust",
       "color": "#dea584",
-      "percent": 39.7
+      "percent": 40.7
     },
     {
       "name": "Go",
       "color": "#00ADD8",
-      "percent": 24.6
+      "percent": 24.1
     },
     {
       "name": "TypeScript",
       "color": "#3178c6",
-      "percent": 21.4
+      "percent": 21.2
     },
     {
       "name": "Python",
       "color": "#3572A5",
-      "percent": 7.3
+      "percent": 7.1
     },
     {
       "name": "Dart",
       "color": "#00B4AB",
-      "percent": 5.3
+      "percent": 5.1
     }
   ],
-  "yearly_contributions": 4556,
+  "yearly_contributions": 4571,
   "daily_counts": {
     "2025-12-28": 1,
     "2025-12-29": 1,
@@ -388,7 +388,8 @@
     "2026-12-19": 29,
     "2026-12-20": 43,
     "2026-12-21": 53,
-    "2026-12-22": 28
+    "2026-12-22": 28,
+    "2026-12-23": 15
   },
-  "updated_at": "2026-12-22"
+  "updated_at": "2026-12-23"
 }
