@@ -8,7 +8,7 @@
   <rect x="318" y="24" width="10" height="10" rx="2" fill="#30a14e"/>
   <rect x="332" y="24" width="10" height="10" rx="2" fill="#216e39"/>
   <text x="350" y="34" fill="#59636e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">More</text>
-  <text x="816" y="34" text-anchor="end" fill="#59636e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">4,259 commits · last 12 months</text>
+  <text x="816" y="34" text-anchor="end" fill="#59636e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">4,268 commits · last 12 months</text>
   <polygon points="54.4,233.1 739.5,233.1 739.5,244.1 54.4,244.1" fill="#e2e8f0" stroke="#cbd5e1" stroke-width="0.7"/>
   <polygon points="739.5,233.1 785.7,186.9 785.7,197.9 739.5,244.1" fill="#cbd5e1" stroke="#cbd5e1" stroke-width="0.7"/>
   <polygon points="100.5,186.9 785.7,186.9 739.5,233.1 54.4,233.1" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.8"/>
@@ -323,7 +323,7 @@
   <g><polygon points="703.1,129.4 707.5,124.9 707.5,219.8 703.1,224.2" fill="#124221"/><polygon points="693.5,129.4 703.1,129.4 703.1,224.2 693.5,224.2" fill="#18572c"/><polygon points="697.9,124.9 707.5,124.9 703.1,129.4 693.5,129.4" fill="#216e39"/></g>
   <g><polygon points="716.1,146.9 720.5,142.5 720.5,219.8 716.1,224.2" fill="#1c6f32"/><polygon points="706.5,146.9 716.1,146.9 716.1,224.2 706.5,224.2" fill="#24873e"/><polygon points="710.9,142.5 720.5,142.5 716.1,146.9 706.5,146.9" fill="#30a14e"/></g>
   <g><polygon points="729.1,122.7 733.5,118.2 733.5,219.8 729.1,224.2" fill="#124221"/><polygon points="719.5,122.7 729.1,122.7 729.1,224.2 719.5,224.2" fill="#18572c"/><polygon points="723.9,118.2 733.5,118.2 729.1,122.7 719.5,122.7" fill="#216e39"/></g>
-  <g><polygon points="742.1,221.0 746.5,216.6 746.5,219.8 742.1,224.2" fill="#cbd5e1"/><polygon points="732.5,221.0 742.1,221.0 742.1,224.2 732.5,224.2" fill="#dde4ec"/><polygon points="736.9,216.6 746.5,216.6 742.1,221.0 732.5,221.0" fill="#edf2f7"/></g>
+  <g><polygon points="742.1,167.5 746.5,163.1 746.5,219.8 742.1,224.2" fill="#259142"/><polygon points="732.5,167.5 742.1,167.5 742.1,224.2 732.5,224.2" fill="#31ac51"/><polygon points="736.9,163.1 746.5,163.1 742.1,167.5 732.5,167.5" fill="#40c463"/></g>
   <g><polygon points="73.1,192.5 77.5,188.0 77.5,225.8 73.1,230.2" fill="#5fc473"/><polygon points="63.5,192.5 73.1,192.5 73.1,230.2 63.5,230.2" fill="#7ad88c"/><polygon points="67.9,188.0 77.5,188.0 73.1,192.5 63.5,192.5" fill="#9be9a8"/></g>
   <g><polygon points="86.1,168.1 90.5,163.6 90.5,225.8 86.1,230.2" fill="#1c6f32"/><polygon points="76.5,168.1 86.1,168.1 86.1,230.2 76.5,230.2" fill="#24873e"/><polygon points="80.9,163.6 90.5,163.6 86.1,168.1 76.5,168.1" fill="#30a14e"/></g>
   <g><polygon points="99.1,169.7 103.5,165.3 103.5,225.8 99.1,230.2" fill="#259142"/><polygon points="89.5,169.7 99.1,169.7 99.1,230.2 89.5,230.2" fill="#31ac51"/><polygon points="93.9,165.3 103.5,165.3 99.1,169.7 89.5,169.7" fill="#40c463"/></g>
